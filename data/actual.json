@@ -4,11 +4,6 @@
   "utm": 72802,
   "semanas": [
     {
-      "lunes": "2026-10-26",
-      "brent": 110.5,
-      "fx": 988.82
-    },
-    {
       "lunes": "2026-11-02",
       "brent": 99.9,
       "fx": 979.39
@@ -32,18 +27,24 @@
       "lunes": "2026-11-30",
       "brent": 94.07,
       "fx": 1034.3
+    },
+    {
+      "lunes": "2026-12-07",
+      "brent": 90.32,
+      "fx": 1032.15,
+      "parcial": true
     }
   ],
   "mercado": {
-    "fecha": "2026-12-07",
-    "brent": 89.89,
-    "wti": 81.59,
-    "rbob": 2.4385,
-    "ulsd": 3.3659,
-    "fx": 1034.97,
+    "fecha": "2026-12-08",
+    "brent": 90.75,
+    "wti": 82.29,
+    "rbob": 2.4876,
+    "ulsd": 3.4046,
+    "fx": 1028.39,
     "nota": "Brent, WTI, RBOB y ULSD: futuros, cierre diario (Yahoo Finance). Dólar observado: SII. Se actualizan solos cada día hábil.",
-    "fxFecha": "2026-12-01",
-    "actualizado": "2026-12-08T22:20:50.532Z"
+    "fxFecha": "2026-12-09",
+    "actualizado": "2026-12-10T01:28:04.352Z"
   },
   "refBanda": {
     "fecha": "2026-12-03",
@@ -59,7 +60,7 @@
       "cvUTM": 0.9559,
       "iebUTM": 6,
       "mayorista": 1430.1,
-      "margen": 82.7,
+      "margen": 82.9,
       "premio": 8.9,
       "base": [
         {
@@ -84,7 +85,7 @@
       "cvUTM": 0.1415,
       "iebUTM": 6,
       "mayorista": 1507.1,
-      "margen": 102.5,
+      "margen": 102.9,
       "premio": 22.1,
       "base": [
         {
@@ -127,7 +128,7 @@
       ]
     },
     "g95": {
-      "margen": 88.8
+      "margen": 89
     }
   },
   "proximasFijaciones": [
@@ -149,7 +150,7 @@
     }
   },
   "supuestos": [
-    "Precios en bomba = promedio de la Región Metropolitana según Bencina en Línea (CNE), con las estaciones que informaron su precio desde el 03-12-2026 (397 en la 93). El margen de distribución y estación es ese promedio menos el precio mayorista estimado. Cada estación cobra distinto: en la RM, 9 de cada 10 estaciones venden la 93 entre $1.457 y $1.562.",
+    "Precios en bomba = promedio de la Región Metropolitana según Bencina en Línea (CNE), con las estaciones que informaron su precio desde el 03-12-2026 (400 en la 93). El margen de distribución y estación es ese promedio menos el precio mayorista estimado. Cada estación cobra distinto: en la RM, 9 de cada 10 estaciones venden la 93 entre $1.458 y $1.562.",
     "La paridad usa precios Argus que no son públicos. El modelo la reemplaza por el Brent (futuros) más un diferencial que se recalibra con cada informe de la CNE. Por eso la división entre \"petróleo crudo\" y \"refinarlo y traerlo\" es una estimación; la suma de ambas sí corresponde al costo de importar oficial.",
     "La banda de referencia se proyecta con la deriva semanal que informa la CNE y el peso de los futuros del Brent. Hacienda fija por decreto los parámetros del precio de referencia (semanas de historia y de futuros, y su ponderación) y puede cambiarlos.",
     "Según el OCEC-UDP, desde el 30-07-2026 el Ejecutivo interpretó la norma del MEPCO de modo que en algunas fijaciones no se aplicaron el umbral de variación ni la banda. La proyección de esta página sigue la regla de la ley (umbral de 2,4% y banda de ±5%), así que puede desviarse si eso se repite.",
@@ -167,21 +168,21 @@
     "Ministerio de Energía, decretos exentos 292 y 294 de 2026 (Diario Oficial, 02-12-2026): precios de referencia y paridad desde el 03-12"
   ],
   "estaciones": {
-    "fecha": "2026-12-08",
+    "fecha": "2026-12-09",
     "desde": "2026-12-03",
     "n": {
-      "g93": 397,
-      "g95": 396,
-      "g97": 371,
-      "diesel": 60
+      "g93": 400,
+      "g95": 399,
+      "g97": 373,
+      "diesel": 61
     },
     "promedio": {
       "g93": 1513,
-      "g95": 1557,
+      "g95": 1558,
       "g97": 1610
     },
     "p05": {
-      "g93": 1457,
+      "g93": 1458,
       "g95": 1496,
       "g97": 1538
     },
@@ -194,7 +195,7 @@
       "copec": {
         "g93": 1512,
         "g95": 1556,
-        "g97": 1607
+        "g97": 1608
       },
       "shell": {
         "g93": 1514,
