@@ -44,7 +44,7 @@
     "fx": 1028.39,
     "nota": "Brent, WTI, RBOB y ULSD: futuros, cierre diario (Yahoo Finance). Dólar observado: SII. Se actualizan solos cada día hábil.",
     "fxFecha": "2026-12-09",
-    "actualizado": "2026-12-10T21:52:47.409Z"
+    "actualizado": "2026-12-11T04:21:52.474Z"
   },
   "refBanda": {
     "fecha": "2026-12-10",
@@ -168,7 +168,7 @@
     "Ministerio de Energía, decretos exentos 298 y 299 de 2026 (Diario Oficial, 10-12-2026): precios de paridad y referencia desde el 10-12"
   ],
   "estaciones": {
-    "fecha": "2026-12-10",
+    "fecha": "2026-12-11",
     "desde": "2026-12-10",
     "n": {
       "g93": 53,
