@@ -30,21 +30,20 @@
     },
     {
       "lunes": "2026-12-07",
-      "brent": 90.13,
-      "fx": 1032.15,
-      "parcial": true
+      "brent": 89.06,
+      "fx": 1032.15
     }
   ],
   "mercado": {
-    "fecha": "2026-12-10",
-    "brent": 90.18,
-    "wti": 81.91,
-    "rbob": 2.4785,
-    "ulsd": 3.3501,
+    "fecha": "2026-12-11",
+    "brent": 84.77,
+    "wti": 77.2,
+    "rbob": 2.3563,
+    "ulsd": 3.2193,
     "fx": 1028.39,
     "nota": "Brent, WTI, RBOB y ULSD: futuros, cierre diario (Yahoo Finance). Dólar observado: SII. Se actualizan solos cada día hábil.",
     "fxFecha": "2026-12-09",
-    "actualizado": "2026-12-12T04:08:58.975Z"
+    "actualizado": "2026-12-13T02:49:16.758Z"
   },
   "refBanda": {
     "fecha": "2026-12-10",
