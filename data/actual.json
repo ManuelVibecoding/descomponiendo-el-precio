@@ -30,21 +30,21 @@
     },
     {
       "lunes": "2026-12-14",
-      "brent": 84.71,
+      "brent": 85.95,
       "fx": 1023.89,
       "parcial": true
     }
   ],
   "mercado": {
-    "fecha": "2026-12-16",
-    "brent": 86.18,
-    "wti": 78.34,
-    "rbob": 2.4068,
-    "ulsd": 3.2417,
+    "fecha": "2026-12-17",
+    "brent": 89.66,
+    "wti": 81.51,
+    "rbob": 2.4621,
+    "ulsd": 3.3443,
     "fx": 1009.79,
     "nota": "Brent, WTI, RBOB y ULSD: futuros, cierre diario (Yahoo Finance). Dólar observado: SII. Se actualizan solos cada día hábil.",
     "fxFecha": "2026-12-17",
-    "actualizado": "2026-12-17T23:41:49.376Z"
+    "actualizado": "2026-12-18T16:44:51.085Z"
   },
   "refBanda": {
     "fecha": "2026-12-17",
@@ -168,13 +168,13 @@
     "Ministerio de Energía, decretos exentos 310 y 311 de 2026 (Diario Oficial, 16-12-2026): precios de referencia y paridad desde el 17-12"
   ],
   "estaciones": {
-    "fecha": "2026-12-17",
+    "fecha": "2026-12-18",
     "desde": "2026-12-17",
     "n": {
-      "g93": 67,
+      "g93": 68,
       "g95": 33,
-      "g97": 47,
-      "diesel": 42
+      "g97": 48,
+      "diesel": 43
     },
     "promedio": {},
     "p05": {},
