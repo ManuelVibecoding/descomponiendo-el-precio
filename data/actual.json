@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-17T20:45:00-03:00",
-  "vigencia": "2026-12-17",
+  "actualizado": "2026-12-24T19:30:00-03:00",
+  "vigencia": "2026-12-24",
   "utm": 72802,
   "semanas": [
     {
@@ -44,29 +44,25 @@
     "fx": 1017.05,
     "nota": "Brent, WTI, RBOB y ULSD: futuros, cierre diario (Yahoo Finance). Dólar observado: SII. Se actualizan solos cada día hábil.",
     "fxFecha": "2026-12-24",
-    "actualizado": "2026-12-24T17:41:55.049Z"
+    "actualizado": "2026-12-24T21:52:41.201Z"
   },
   "refBanda": {
-    "fecha": "2026-12-17",
-    "brent": 86.18,
+    "fecha": "2026-12-24",
+    "brent": 90.65,
     "nota": "Brent del último informe CNE; la proyección mueve la banda respecto de este valor."
   },
   "combustibles": {
     "g93": {
-      "paridad": 764.9,
-      "bandaSup": 895.3,
-      "deriva": 0.31,
-      "futPeso": 0.4,
-      "cvUTM": 0.181,
+      "paridad": 776,
+      "bandaSup": 786,
+      "deriva": -1.25,
+      "futPeso": 0.02,
+      "cvUTM": 0,
       "iebUTM": 6,
-      "mayorista": 1430.1,
-      "margen": 82.9,
+      "mayorista": 1437.2,
+      "margen": 82.5,
       "premio": 8.9,
       "base": [
-        {
-          "f": "2026-12-03",
-          "v": 1360.5
-        },
         {
           "f": "2026-12-10",
           "v": 1385.3
@@ -74,24 +70,24 @@
         {
           "f": "2026-12-17",
           "v": 1416.9
+        },
+        {
+          "f": "2026-12-24",
+          "v": 1437.2
         }
       ]
     },
     "g97": {
-      "paridad": 866.6,
-      "bandaSup": 976.6,
-      "deriva": 3.01,
+      "paridad": 877.4,
+      "bandaSup": 983.8,
+      "deriva": 0.76,
       "futPeso": 0.2,
-      "cvUTM": -0.6262,
+      "cvUTM": -0.4349,
       "iebUTM": 6,
-      "mayorista": 1507.1,
-      "margen": 102.9,
+      "mayorista": 1540.6,
+      "margen": 101.7,
       "premio": 22.1,
       "base": [
-        {
-          "f": "2026-12-03",
-          "v": 1496.8
-        },
         {
           "f": "2026-12-10",
           "v": 1519.4
@@ -99,24 +95,24 @@
         {
           "f": "2026-12-17",
           "v": 1552.7
+        },
+        {
+          "f": "2026-12-24",
+          "v": 1572.3
         }
       ]
     },
     "diesel": {
-      "paridad": 1059.8,
-      "bandaSup": 1208.9,
-      "deriva": 1.25,
-      "futPeso": 0.23,
-      "cvUTM": 0.1747,
+      "paridad": 1022,
+      "bandaSup": 1058,
+      "deriva": -4.65,
+      "futPeso": 0,
+      "cvUTM": 0.2552,
       "iebUTM": 1.5,
-      "mayorista": 1375,
-      "margen": 90.9,
-      "premio": -6.8,
+      "mayorista": 1342.1,
+      "margen": 90.1,
+      "premio": -1.6,
       "base": [
-        {
-          "f": "2026-12-03",
-          "v": 1479.5
-        },
         {
           "f": "2026-12-10",
           "v": 1403.1
@@ -124,23 +120,27 @@
         {
           "f": "2026-12-17",
           "v": 1362.3
+        },
+        {
+          "f": "2026-12-24",
+          "v": 1323.5
         }
       ]
     },
     "g95": {
-      "margen": 89
+      "margen": 88.8
     }
   },
   "proximasFijaciones": [
-    "2026-12-24",
     "2027-01-14",
     "2027-02-04",
     "2027-02-25",
-    "2027-03-18"
+    "2027-03-18",
+    "2027-04-08"
   ],
   "congelamiento": {
-    "estado": "ley vigente: Ley 21.857, publicada en el Diario Oficial el 17-11-2026",
-    "detalle": "Acuerdo del 12-11 con gremios de camioneros, aprobado por el Congreso. Desde el jueves 19-11 ENAP aplicó la rebaja: -$38,7/L en las gasolinas 93 y 97 y -$141,9/L en el diésel (ya incluida en el precio mayorista). Desde ahí los precios solo pueden mantenerse o bajar hasta el 07-04-2027, con techo en los precios del 05-11 (el diésel, $100/L bajo ese valor). El 03-12 las gasolinas bajaron $33,5/L. El 10-12 y el 17-12 ENAP informó $0 en 93, 97 y diésel. El 17-12 el impuesto específico volvió a bajar en las gasolinas (componente variable de 0,6160 a 0,1810 UTM/m³ en la 93 y de -0,1686 a -0,6262 en la 97) y subió en el diésel (de -0,3865 a 0,1747 UTM/m³), pero el precio mayorista no se movió. La rebaja va por fuera del impuesto específico que publica el SII.",
+    "estado": "ley vigente: Ley 21.857, publicada en el Diario Oficial el 17-11-2026; techo de precios hasta el 07-04-2027",
+    "detalle": "Acuerdo del 12-11 con gremios de camioneros, aprobado por el Congreso. Desde el jueves 19-11 ENAP aplicó la rebaja: -$38,7/L en las gasolinas 93 y 97 y -$141,9/L en el diésel (ya incluida en el precio mayorista). Desde ahí los precios no pueden superar los del 05-11 (el diésel, al menos $100/L bajo ese valor) hasta el 07-04-2027; luego se retoma el MEPCO habitual. El 03-12 las gasolinas bajaron $33,5/L; el 10-12 y el 17-12 no hubo cambios. El 24-12 ENAP informó +$7,1/L en la 93, +$33,5/L en la 97 y -$32,9/L en el diésel: las gasolinas pueden subir mientras sigan bajo el techo. Ese mismo día el componente variable quedó en 0,0000 UTM/m³ en la 93, -0,4349 en la 97 y 0,2552 en el diésel. La rebaja de la ley va por fuera del impuesto específico que publica el SII.",
     "desde": "2026-11-19",
     "hasta": "2027-04-07",
     "rebaja": {
@@ -150,7 +150,7 @@
     }
   },
   "supuestos": [
-    "Precios en bomba = promedio de la Región Metropolitana según Bencina en Línea (CNE), con las estaciones que informaron su precio desde el 03-12-2026 (400 en la 93). El margen de distribución y estación es ese promedio menos el precio mayorista estimado. Cada estación cobra distinto: en la RM, 9 de cada 10 estaciones venden la 93 entre $1.458 y $1.562.",
+    "Precios en bomba = promedio de la Región Metropolitana según Bencina en Línea (CNE), con las estaciones que informaron su precio desde el 24-12-2026 (383 en la 93). El margen de distribución y estación es ese promedio menos el precio mayorista estimado. Cada estación cobra distinto: en la RM, 9 de cada 10 estaciones venden la 93 entre $1.465 y $1.569.",
     "La paridad usa precios Argus que no son públicos. El modelo la reemplaza por el Brent (futuros) más un diferencial que se recalibra con cada informe de la CNE. Por eso la división entre \"petróleo crudo\" y \"refinarlo y traerlo\" es una estimación; la suma de ambas sí corresponde al costo de importar oficial.",
     "La banda de referencia se proyecta con la deriva semanal que informa la CNE y el peso de los futuros del Brent. Hacienda fija por decreto los parámetros del precio de referencia (semanas de historia y de futuros, y su ponderación) y puede cambiarlos.",
     "Según el OCEC-UDP, desde el 30-07-2026 el Ejecutivo interpretó la norma del MEPCO de modo que en algunas fijaciones no se aplicaron el umbral de variación ni la banda. La proyección de esta página sigue la regla de la ley (umbral de 2,4% y banda de ±5%), así que puede desviarse si eso se repite.",
@@ -159,30 +159,60 @@
   "fuentes": [
     "CNE, informes técnicos MEPCO y decretos de paridad y referencia (Diario Oficial)",
     "SII, componentes del impuesto específico 2026 y UTM",
-    "ENAP, informe semanal de precios estimados (16-12-2026)",
+    "ENAP, informe semanal de precios estimados (23-12-2026)",
     "Banco Central / SII, dólar observado",
     "OCEC-UDP, boletines MEPCO",
     "Yahoo Finance (futuros) para Brent, WTI, RBOB y ULSD, y SII para el dólar observado: actualización automática cada día hábil",
     "Bencina en Línea (CNE), precios por estación de servicio (api.bencinaenlinea.cl), 13-11-2026",
     "Ley 21.857 (Diario Oficial, 17-11-2026), que contiene las alzas de la gasolina y el diésel",
-    "Ministerio de Energía, decretos exentos 310 y 311 de 2026 (Diario Oficial, 16-12-2026): precios de referencia y paridad desde el 17-12"
+    "Ministerio de Energía, decretos exentos 313 y 314 de 2026 (Diario Oficial, 23-12-2026): precios de referencia y paridad desde el 24-12"
   ],
   "estaciones": {
     "fecha": "2026-12-24",
-    "desde": "2026-12-17",
+    "desde": "2026-12-24",
     "n": {
-      "g93": 14,
-      "g95": 12,
-      "g97": 10,
-      "diesel": 9
+      "g93": 383,
+      "g95": 384,
+      "g97": 361,
+      "diesel": 386
     },
-    "promedio": {},
-    "p05": {},
-    "p95": {},
+    "promedio": {
+      "g93": 1520,
+      "g95": 1578,
+      "g97": 1642,
+      "diesel": 1432
+    },
+    "p05": {
+      "g93": 1465,
+      "g95": 1516,
+      "g97": 1570,
+      "diesel": 1387
+    },
+    "p95": {
+      "g93": 1569,
+      "g95": 1631,
+      "g97": 1694,
+      "diesel": 1474
+    },
     "marcas": {
-      "copec": {},
-      "shell": {},
-      "aramco": {}
+      "copec": {
+        "g93": 1519,
+        "g95": 1575,
+        "g97": 1640,
+        "diesel": 1431
+      },
+      "shell": {
+        "g93": 1521,
+        "g95": 1580,
+        "g97": 1644,
+        "diesel": 1432
+      },
+      "aramco": {
+        "g93": 1528,
+        "g95": 1587,
+        "g97": 1650,
+        "diesel": 1441
+      }
     }
   }
 }
