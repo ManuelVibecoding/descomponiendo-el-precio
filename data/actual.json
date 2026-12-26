@@ -31,8 +31,7 @@
     {
       "lunes": "2026-12-21",
       "brent": 91.49,
-      "fx": 1011.87,
-      "parcial": true
+      "fx": 1011.87
     }
   ],
   "mercado": {
@@ -44,7 +43,7 @@
     "fx": 1017.05,
     "nota": "Brent, WTI, RBOB y ULSD: futuros, cierre diario (Yahoo Finance). Dólar observado: SII. Se actualizan solos cada día hábil.",
     "fxFecha": "2026-12-24",
-    "actualizado": "2026-12-25T17:41:06.290Z"
+    "actualizado": "2026-12-26T16:50:15.011Z"
   },
   "refBanda": {
     "fecha": "2026-12-24",
@@ -60,7 +59,7 @@
       "cvUTM": 0,
       "iebUTM": 6,
       "mayorista": 1437.2,
-      "margen": 82.9,
+      "margen": 82.8,
       "premio": 8.9,
       "base": [
         {
@@ -85,7 +84,7 @@
       "cvUTM": -0.4349,
       "iebUTM": 6,
       "mayorista": 1540.6,
-      "margen": 102.1,
+      "margen": 102,
       "premio": 22.1,
       "base": [
         {
@@ -128,7 +127,7 @@
       ]
     },
     "g95": {
-      "margen": 89.3
+      "margen": 89.2
     }
   },
   "proximasFijaciones": [
@@ -150,7 +149,7 @@
     }
   },
   "supuestos": [
-    "Precios en bomba = promedio de la Región Metropolitana según Bencina en Línea (CNE), con las estaciones que informaron su precio desde el 24-12-2026 (388 en la 93). El margen de distribución y estación es ese promedio menos el precio mayorista estimado. Cada estación cobra distinto: en la RM, 9 de cada 10 estaciones venden la 93 entre $1.465 y $1.569.",
+    "Precios en bomba = promedio de la Región Metropolitana según Bencina en Línea (CNE), con las estaciones que informaron su precio desde el 24-12-2026 (390 en la 93). El margen de distribución y estación es ese promedio menos el precio mayorista estimado. Cada estación cobra distinto: en la RM, 9 de cada 10 estaciones venden la 93 entre $1.465 y $1.569.",
     "La paridad usa precios Argus que no son públicos. El modelo la reemplaza por el Brent (futuros) más un diferencial que se recalibra con cada informe de la CNE. Por eso la división entre \"petróleo crudo\" y \"refinarlo y traerlo\" es una estimación; la suma de ambas sí corresponde al costo de importar oficial.",
     "La banda de referencia se proyecta con la deriva semanal que informa la CNE y el peso de los futuros del Brent. Hacienda fija por decreto los parámetros del precio de referencia (semanas de historia y de futuros, y su ponderación) y puede cambiarlos.",
     "Según el OCEC-UDP, desde el 30-07-2026 el Ejecutivo interpretó la norma del MEPCO de modo que en algunas fijaciones no se aplicaron el umbral de variación ni la banda. La proyección de esta página sigue la regla de la ley (umbral de 2,4% y banda de ±5%), así que puede desviarse si eso se repite.",
@@ -168,13 +167,13 @@
     "Ministerio de Energía, decretos exentos 313 y 314 de 2026 (Diario Oficial, 23-12-2026): precios de referencia y paridad desde el 24-12"
   ],
   "estaciones": {
-    "fecha": "2026-12-25",
+    "fecha": "2026-12-26",
     "desde": "2026-12-24",
     "n": {
-      "g93": 388,
-      "g95": 389,
-      "g97": 365,
-      "diesel": 391
+      "g93": 390,
+      "g95": 391,
+      "g97": 367,
+      "diesel": 393
     },
     "promedio": {
       "g93": 1520,
@@ -184,8 +183,8 @@
     },
     "p05": {
       "g93": 1465,
-      "g95": 1516,
-      "g97": 1571,
+      "g95": 1517,
+      "g97": 1572,
       "diesel": 1388
     },
     "p95": {
